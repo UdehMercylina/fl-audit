@@ -99,7 +99,7 @@ for rnd in range(1, args.rounds + 1):
     print(f"round {rnd:2d} | test acc {acc:.4f} | {time.time() - t0:.0f}s")
 
 os.makedirs("results", exist_ok=True)
-name = f"results/fed_{args.strategy}_alpha{args.alpha}.json"
+name = f"results/fed_{args.strategy}_alpha{args.alpha}_mu{mu}_seed{args.seed}.json"
 json.dump({"config": vars(args), "history": history, "final_acc": history[-1], "log": log},
           open(name, "w"))
 print("Saved", name)
