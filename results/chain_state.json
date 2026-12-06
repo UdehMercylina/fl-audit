@@ -1,0 +1,106 @@
+{
+  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "results": "results/fed_fedavg_alpha100.0.json",
+  "rounds": [
+    {
+      "round": 1,
+      "gas": 298197,
+      "seconds": 0.0347
+    },
+    {
+      "round": 2,
+      "gas": 298185,
+      "seconds": 0.0352
+    },
+    {
+      "round": 3,
+      "gas": 298173,
+      "seconds": 0.0366
+    },
+    {
+      "round": 4,
+      "gas": 298185,
+      "seconds": 0.035
+    },
+    {
+      "round": 5,
+      "gas": 298209,
+      "seconds": 0.0361
+    },
+    {
+      "round": 6,
+      "gas": 298209,
+      "seconds": 0.0356
+    },
+    {
+      "round": 7,
+      "gas": 298185,
+      "seconds": 0.0405
+    },
+    {
+      "round": 8,
+      "gas": 298185,
+      "seconds": 0.0337
+    },
+    {
+      "round": 9,
+      "gas": 298197,
+      "seconds": 0.0339
+    },
+    {
+      "round": 10,
+      "gas": 298185,
+      "seconds": 0.0349
+    },
+    {
+      "round": 11,
+      "gas": 298185,
+      "seconds": 0.0364
+    },
+    {
+      "round": 12,
+      "gas": 298185,
+      "seconds": 0.0337
+    },
+    {
+      "round": 13,
+      "gas": 298197,
+      "seconds": 0.0343
+    },
+    {
+      "round": 14,
+      "gas": 298197,
+      "seconds": 0.0342
+    },
+    {
+      "round": 15,
+      "gas": 298209,
+      "seconds": 0.034
+    },
+    {
+      "round": 16,
+      "gas": 298197,
+      "seconds": 0.0337
+    },
+    {
+      "round": 17,
+      "gas": 298185,
+      "seconds": 0.0359
+    },
+    {
+      "round": 18,
+      "gas": 298161,
+      "seconds": 0.0338
+    },
+    {
+      "round": 19,
+      "gas": 298197,
+      "seconds": 0.0349
+    },
+    {
+      "round": 20,
+      "gas": 298197,
+      "seconds": 0.0375
+    }
+  ]
+}
